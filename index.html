@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XWear</title>
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="/img/icons/logo.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Menu -->
+    <header class="header">
+        <div class="menu_el">
+            <img class="logo" src="img/icons/logo.png" alt="logo">
+            <ul class="nav_menu">
+                <li class="nav__menu"><a class="nav_menu_text" href="#">Одяг <box-icon class="arrow" type='solid'
+                            name='chevron-down' color="grey"></box-icon></a> </li>
+                <li class="nav__menu"><a class="nav_menu_text" href="#">Взуття <box-icon class="arrow" type='solid'
+                            name='chevron-down' color="grey"></box-icon></a></li>
+                <li class="nav__menu"><a class="nav_menu_text" href="#">Аксесуари <box-icon class="arrow" type='solid'
+                            name='chevron-down' color="grey"></box-icon></a></li>
+                <li class="nav__menu"><a class="nav_menu_text" href="#">Бренди <box-icon class="arrow" type='solid'
+                            name='chevron-down' color="grey"></box-icon></a></li>
+                <li class="nav__menu"><a class="nav_menu_text" href="#">Розрахунок вартості</box-icon></a></li>
+                <li class="nav__menu"><a class="nav_menu_text" href="#">Інформація <box-icon class="arrow" type='solid'
+                            name='chevron-down' color="grey"></box-icon></a></li>
+            </ul>
+
+            <div class="nav_icons">
+                <box-icon class="nav__icons search" name='search' color="#fff"></box-icon>
+                <box-icon class="nav__icons" name='star' color="#fff"></box-icon>
+                <box-icon class="nav__icons" name='user' color='#fff'></box-icon>
+                <box-icon class="nav__icons" name='basket' color='#fff'></box-icon>
+                <p class="wallet">12 000 ₴</p>
+                <div class="circle">
+                    <h5 class="circle_text">7</h5>
+                </div>
+            </div>
+
+        </div>
+
+        <nav>
+            <div class="navbar">
+                <div class="container nav-container">
+                    <input class="checkbox" type="checkbox" name="" id="" />
+                    <div class="hamburger-lines">
+                        <span class="line line1"></span>
+                        <span class="line line2"></span>
+                        <span class="line line3"></span>
+                    </div>
+                    <div class="logo">
+
+                    </div>
+                    <div class="menu-items">
+                        <li><a href="#">Одяг <box-icon class="arrow" type='solid' name='chevron-down' color="grey">
+                                </box-icon></a> </a></li>
+                        <li><a href="#">Взуття <box-icon class="arrow" type='solid' name='chevron-down' color="grey">
+                                </box-icon></a> </a></li>
+                        <li><a href="#">Аксесуари <box-icon class="arrow" type='solid' name='chevron-down' color="grey">
+                                </box-icon></a> </a></li>
+                        <li><a href="#">Бренди <box-icon class="arrow" type='solid' name='chevron-down' color="grey">
+                                </box-icon></a> </a></li>
+                        <li><a href="#">Розрахунок вартості <box-icon class="arrow" type='solid' name='chevron-down'
+                                    color="grey"></box-icon></a> </a></li>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+    <!-- Message Icon -->
+    <!-- <img href="#" class="message_icon" src="/img/icons/contact_message.png" alt="msg"> -->
+
+    <!-- Slider -->
+    <section class="swiper_section">
+        <div class="slider">
+            <div class="slide">
+                <img class="slide_img" src="img/content_imgs/slider_fisrt.png" alt="Слайд 1">
+            </div>
+            <div class="slide">
+                <img class="slide_img" src="img/content_imgs/slider_2.png" alt="Слайд 2">
+            </div>
+
+            <div class="catalog">
+                <h1 class="main_text">Великий <br>асортимент<br> одягу</h1>
+                <p class="sub_main_text">Одяг від відомих брендів у нас в каталозі. <br> Лише якісні речі.</p>
+                <button class="btn_catalog">Перейти в каталог <box-icon class="arrow_right" name='chevron-right'
+                        color="#fff"></box-icon></button>
+                <div class="swiper_btn_container">
+                    <button class="prev">
+                        <box-icon class="swiper__btn" name='chevron-left' color='#000'></box-icon>
+                    </button>
+                    <button class="next">
+                        <box-icon class="swiper__btn" name='chevron-right' color='#000'></box-icon>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shoes -->
+    <section class="shoes">
+        <div class="catalog_shoes">
+            <h2 class="catalog_shoes_text">Взуття</h2>
+            <div class="more_shoes_block">
+                <a href="#" class="more_shoes">Більше товарів</a>
+                <box-icon class="more_shoes_arrow" name='chevron-right' color='#000'></box-icon>
+            </div>
+        </div>
+
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <a href="catalog.html">
+                            <img class="slider_img" src="img/content_imgs/shoes_catalog/air_force_1.png" alt="">
+                        </a>
+                        <h3 class="name">Air Force 1 Ultra</h3>
+                        <p class="price">від 4 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <a href="catalog.html">
+                            <img class="slider_img" src="img/content_imgs/shoes_catalog/air_force_1_black.png" alt="">
+                        </a>
+                        <h3 class="name">Air Force 1 Dual Fashion</h3>
+                        <p class="price">від 4 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <a href="catalog.html">
+                            <img class="slider_img" src="img/content_imgs/shoes_catalog/air_force_flyknit_walking.png"
+                                alt="">
+                        </a>
+                        <h3 class="name">Air Force 1 Ultra Flyknit</h3>
+                        <p class="price">від 4 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <a href="catalog.html">
+                            <img class="slider_img" src="img/content_imgs/shoes_catalog/air_force_football.png" alt="">
+                        </a>
+                        <h3 class="name">Air Force Boots Ultra Flyknit</h3>
+                        <p class="price">від 4 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <a href="catalog.html">
+                            <img class="slider_img" src="img/content_imgs/shoes_catalog/air_force_walking.png" alt="">
+                        </a>
+                        <h3 class="name">Air Max 1</h3>
+                        <p class="price">від 4 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <a href="catalog.html">
+                            <img class="slider_img" src="img/content_imgs/shoes_catalog/flyknit_air_force.png" alt="">
+                        </a>
+                        <h3 class="name">Nike Ultra Flywire</h3>
+                        <p class="price">від 4 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <a href="catalog.html">
+                            <img class="slider_img" src="img/content_imgs/shoes_catalog/men_soccer.png" alt="">
+                        </a>
+                        <h3 class="name">Nike Court Zoom Cage 2</h3>
+                        <p class="price">від 4 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <a href="catalog.html">
+                            <img class="slider_img" src="img/content_imgs/shoes_catalog/nike_court_run.png" alt="">
+                        </a>
+                        <h3 class="name">Nike Court Hoka</h3>
+                        <p class="price">від 4 000 ₴</p>
+                    </div>
+                </div>
+            </div>
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+        </div>
+
+    </section>
+
+    <!-- Wear -->
+    <section class="clothes">
+        <div class="catalog_shoes">
+            <h2 class="catalog_shoes_text">Одяг</h2>
+            <div class="more_shoes_block">
+                <a href="#" class="more_shoes">Більше товарів</a>
+                <box-icon class="more_shoes_arrow" name='chevron-right' color='#000'></box-icon>
+            </div>
+        </div>
+
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/clothes_catalog/blue_shirt.png" alt="">
+                        <h3 class="name">Shirt Blue</h3>
+                        <p class="price">від 2 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/clothes_catalog/yellow_sweater.png"
+                            alt="">
+                        <h3 class="name">Sweater Yellow</h3>
+                        <p class="price">від 2 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/clothes_catalog/t-shirt.png" alt="">
+                        <h3 class="name">T-shirt Black</h3>
+                        <p class="price">від 2 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/clothes_catalog/blue_sweater.png"
+                            alt="">
+                        <h3 class="name">Sweater Blue</h3>
+                        <p class="price">від 2 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/clothes_catalog/blue_shirt.png"" alt="">
+                        <h3 class=" name">Shirt Blue</h3>
+                        <p class="price">від 2 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/clothes_catalog/yellow_sweater.png"
+                            alt="">
+                        <h3 class="name">Sweater Yellow</h3>
+                        <p class="price">від 2 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/clothes_catalog/t-shirt.png" alt="">
+                        <h3 class="name">T-shirt Black</h3>
+                        <p class="price">від 2 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/clothes_catalog/blue_sweater.png"
+                            alt="">
+                        <h3 class="name">Sweater Blue</h3>
+                        <p class="price">від 2 000 ₴</p>
+                    </div>
+                </div>
+            </div>
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+        </div>
+    </section>
+
+    <!-- Accessoires -->
+    <section class="accessories">
+        <div class="catalog_shoes">
+            <h2 class="catalog_shoes_text">Аксесуари</h2>
+            <div class="more_shoes_block">
+                <a href="#" class="more_shoes">Більше товарів</a>
+                <box-icon class="more_shoes_arrow" name='chevron-right' color='#000'></box-icon>
+            </div>
+        </div>
+
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/accessories_catalog/cap_black.png"
+                            alt="">
+                        <h3 class="name">Cap Black</h3>
+                        <p class="price">від 1 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/accessories_catalog/pouch_orange.png"
+                            alt="">
+                        <h3 class="name">Pouch Orange</h3>
+                        <p class="price">від 1 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/accessories_catalog/hat_lite_brown.png"
+                            alt="">
+                        <h3 class="name">Hat Lite Brown</h3>
+                        <p class="price">від 1 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/accessories_catalog/bag_cow.png" alt="">
+                        <h3 class="name">Bag Cow Color</h3>
+                        <p class="price">від 1 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/accessories_catalog/cap_black.png"
+                            alt="">
+                        <h3 class="name">Cap Black</h3>
+                        <p class="price">від 1 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/accessories_catalog/pouch_orange.png"
+                            alt="">
+                        <h3 class="name">Pouch Orange</h3>
+                        <p class="price">від 1 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/accessories_catalog/hat_lite_brown.png"
+                            alt="">
+                        <h3 class="name">Hat Lite Brown</h3>
+                        <p class="price">від 1 000 ₴</p>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card_container">
+                        <img href="catalog.html" class="slider_img" src="img/content_imgs/accessories_catalog/bag_cow.png" alt="">
+                        <h3 class="name">Bag Cow Color</h3>
+                        <p class="price">від 1 000 ₴</p>
+                    </div>
+                </div>
+            </div>
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+        </div>
+    </section>
+
+    <section class="calculate_cost">
+        <div class="text_block_cost">
+            <h2 class="main_calculate_text">Розрахувати <br> вартість</h2>
+            <p class="description">Якщо вам не вдалося знайти те, що шукали, ви завжди можете скористатися автоматичним
+                розрахунком вартість замовлення на маркетплейсі Poizon, включаючи комісію сервісу та доставку.</p>
+            <div class="circle_prompt">
+                <div class="circle__prompt">
+                    <h4 class="subsequence">1</h4>
+                </div>
+                <p class="subsequence_text">Детальна, покрокова стаття про те, як встановити програму Poizon</p>
+                <div class="circle__prompt text_fix">
+                    <h4 class="subsequence">2</h4>
+                </div>
+                <p class="subsequence_text">Напишіть нам у Telegram або WhatsApp яку річ хочете купити</p>
+            </div>
+            <button class="calculate_cost_btn">Розрахувати вартість<box-icon class="arrow_right" name='chevron-right'
+                    color="#fff"></box-icon></button>
+        </div>
+        <div class="phone_img">
+            <img class="phone" src="img/content_imgs/phone_calc.png" alt="phone">
+        </div>
+    </section>
+
+    <section class="about_shop">
+        <div class="about_shop_container">
+            <div class="about_shop_wrapper">
+                <div class="about_main_container">
+                    <h2 class="about_main_text">Про інтернет-<br>магазин xwear</h2>
+                    <p class="about_subtitle_main">Команда XWEAR надає послугу доставки тільки оригінальних товарів з
+                        найбільшого китайського маркетплейсу Poizon, щоб наші клієнти заощаджували понад 40% на кожній
+                        покупці.<br><br>
+                        Працюємо без посередників, завдяки чому можемо надавати найкращу ціну. Швидка, безкоштовна
+                        доставка.<br><br>
+                        Сайт, на якому можна буде зручно оформити покупку, не скачуючи китайський мобільний додаток
+                        Poizon,
+                        із зручною фільтрацією величезної кількості товарів, а також з можливістю відразу побачити
+                        остаточну
+                        ціну товару.</p>
+                </div>
+            </div>
+            <div class="discription_prompt">
+                <div class="discription_prompt_container">
+                    <div class="container_img_prompt">
+                        <img class="discription_img" src="img/icons/box_icon.png" alt="">
+                        <img class="discription_img" src="img/icons/profile_icon.png" alt="">
+                        <img class="discription_img" src="img/icons/calendar_icon.png" alt="">
+                    </div>
+
+                    <div class="discription_text_container">
+                        <h4 class="discription_img_text">Безкоштовна доставка по всій Україні</h4>
+                        <p class="discription_subtitle">Доставимо вам замовлення абсолютно безкоштовно до всіх
+                            куточків України</p>
+                        <h4 class="discription_img_text">Ми працюємо без посередників</h4>
+                        <p class="discription_subtitle">Між нами та клієнтом немає третього зайвого</p>
+                        <h4 class="discription_img_text">Простота у замовленні та використанні</h4>
+                        <p class="discription_subtitle">Для замовлення з Poizon не потрібно жодних програм</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="shop_blog">
+        <div class="blog_main_container">
+            <h2 class="blog_main_text">Наший Блог</h2>
+            <div class="more_article_block">
+                <a href="#" class="more_article_text">Більше статей</a>
+                <box-icon class="more_article_arrow" name='chevron-right' color='#000'></box-icon>
+            </div>
+        </div>
+        <div class="wrapper_container">
+            <div class="wrapper_blog">
+                <img class="wrapper_blog_img" src="img/content_imgs/shop_blog/wear.png" alt="Image 1">
+                <h2 class="wrapper_title">Робимо знижки на весь жіночий одяг осіннього сезону</h2>
+                <h3 class="wrapper_subtitle">Ми запускаємо акцію. Готуйся до осені з літа. Протягом усього літа купуйте
+                    жіночі осінні <br> речі зі
+                    знижками.</h3>
+                <div class="learn_more_block">
+                    <a href="#" class="learn_more_text">Дізнатися більше</a>
+                    <h5 class="learn_more_date">7 червня 2024</h5>
+                </div>
+            </div>
+            <div class="wrapper_blog">
+                <img class="wrapper_blog_img" src="img/content_imgs/shop_blog/jeans.png" alt="Image 2">
+                <h2 class="wrapper_title">Робимо знижки на весь жіночий одяг осіннього сезону</h2>
+                <h3 class="wrapper_subtitle">Ми запускаємо акцію. Готуйся до осені з літа. Протягом усього літа купуйте
+                    жіночі осінні <br> речі зі
+                    знижками.</h3>
+                <div class="learn_more_block">
+                    <a href="#" class="learn_more_text">Дізнатися більше</a>
+                    <h5 class="learn_more_date">7 червня 2024</h5>
+                </div>
+            </div>
+            <div class="wrapper_blog">
+                <img class="wrapper_blog_img" src="img/content_imgs/shop_blog/xwear_jeans.png" alt="Image 3">
+                <h2 class="wrapper_title">Робимо знижки на весь жіночий одяг осіннього сезону</h2>
+                <h3 class="wrapper_subtitle">Ми запускаємо акцію. Готуйся до осені з літа. Протягом усього літа купуйте
+                    жіночі осінні <br> речі зі
+                    знижками.</h3>
+                <div class="learn_more_block">
+                    <a href="#" class="learn_more_text">Дізнатися більше</a>
+                    <h5 class="learn_more_date">7 червня 2024</h5>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer_container">
+                <div class="footer_block">
+                    <h3 class="footer_block_title">Каталог</h3>
+                    <ul class="list">
+                        <li class="list_item"><a class="list_text" href="#">Одяг</a></li>
+                        <li class="list_item"><a class="list_text" href="#">Взуття</a></li>
+                        <li class="list_item"><a class="list_text" href="#">Аксесуари</a></li>
+                        <li class="list_item"><a class="list_text" href="#">Розрахунок вартості</a></li>
+                        <img class="xwear_footer" src="img/footer_icons/xwear_icon_footer.png" alt="xwear_footer">
+                    </ul>
+
+                </div>
+                <div class="footer_block">
+                    <h3 class="footer_block_title">Інформація</h3>
+                    <ul class="list">
+                        <li class="list_item"><a class="list_text" href="#">Блог</a></li>
+                        <li class="list_item"><a class="list_text" href="#">Контакти</a></li>
+                        <li class="list_item"><a class="list_text" href="#">Доставка</a></li>
+                        <li class="list_item"><a class="list_text" href="#">Оплата</a></li>
+                        <li class="list_item"><a class="list_text" href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer_block">
+                    <h3 class="footer_block_title">Контакти</h3>
+                    <ul class="list">
+                        <li class="list_item"><a class="list_text" href="#"><span
+                                    class="social_email">info@xwear.info</span></a></li>
+                        <li class="list_item"><a class="list_text" href="tel:+380987722034"><span class="social_tel">+38
+                                    099 999 99 99</span></a></li>
+                        <li class="list_item"><a class="list_text" href="#"><span class="social">Месенджери</span></a>
+                        </li>
+                        <img href="#" class="social_icons" src="img/footer_icons/telegram_icon.png" alt="tg">
+                        <img href="#" class="social_icons social_fix_position" src="img/footer_icons/whatsup_icon.png"
+                            alt="wtsup">
+                        <li class="list_item"><a class="list_text" href="#"><span class="social">Наші соц.
+                                    мережі</span></a></li>
+                        <img href="#" class="social_icons" src="img/footer_icons/instagram_icon.png" alt="inst">
+                    </ul>
+                </div>
+                <div class="footer_block">
+                    <h3 class="footer_block_title">Підписка та новини</h3>
+                    <ul class="list">
+                        <li class="list_item"><a class="list_text" href="#"><span class="push_msg">Будьте в курсі знижок
+                                    та новин</span></a></li>
+                        <li class="list_item">
+                            <div class="container_send">
+                                <input class="email_input" type="email" id="email" placeholder="Ваш email">
+                                <button class="send_btn" onclick="submitEmail()">
+                                    <box-icon name='chevron-right' color='#000'></box-icon>
+                                </button>
+                            </div>
+                        </li>
+                        <li class="list_item"><a class="list_text" href="#"><span class="subscribe">Підписуючись на
+                                    розсилку, ви <br> погоджуєтесь з обробкою персональних <br> даних</span></a></li>
+                    </ul>
+                    <div class="doc_footer">
+                        <a href="#" class="doc__footer">Політика конфіденційності</a>
+                        <a href="#" class="doc__footer">Угода користувача</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Connecting Swiper JS -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+        <!-- Connecting JS -->
+        <script src="js/script.js"></script>
+</body>
+
+</html>
