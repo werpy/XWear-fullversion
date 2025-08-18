@@ -377,6 +377,7 @@
 }
 
 .about_main_container {
+    min-height: 10vh;
     display: flex;
     flex-direction: column;
 }
@@ -751,7 +752,7 @@
     padding-top: 120px;
     background-color: #000000;
     height: 100vh;
-    width: 32vh;
+    width: 70vh;
     transform: translate(-150%);
     display: flex;
     flex-direction: column;
@@ -759,6 +760,16 @@
     padding-left: 50px;
     transition: transform 0.5s ease-in-out;
     text-align: center;
+}
+
+.menu-items a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-items .arrow {
+    margin-left: 20px;
 }
 
 .navbar .menu-items li {
@@ -1076,6 +1087,12 @@
     }
 }
 
+@media (max-width: 490px) {
+    .main_text {
+        font-size: 40px;
+    }
+}
+
 @media (max-width: 482px) {
     .discription_prompt {
         display: flex;
@@ -1103,6 +1120,36 @@
 @media (max-width: 475px) {
     .footer {
         height: 1100px;
+    }
+
+    .blog_main_container {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .blog_main_text {
+        font-size: 25px;
+    }
+
+    .more_article_text {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 460px) {
+    .calculate_cost_btn {
+        display: flex;
+        align-items: center;
+        text-align: left;
+        padding-left: 20px;
+        width: 200px;
+    }
+}
+
+@media (max-width: 404px) {
+    .about_main_container {
+        margin-bottom: 100px;
     }
 }
 
