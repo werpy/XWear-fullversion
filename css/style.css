@@ -765,7 +765,7 @@
 .menu-items a {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: left;
 }
 
 .menu-items .arrow {
